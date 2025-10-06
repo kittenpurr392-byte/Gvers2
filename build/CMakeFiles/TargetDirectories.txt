@@ -1,0 +1,15 @@
+/workspace/project/build/CMakeFiles/menuconfig.dir
+/workspace/project/build/CMakeFiles/confserver.dir
+/workspace/project/build/CMakeFiles/save-defconfig.dir
+/workspace/project/build/CMakeFiles/flash.dir
+/workspace/project/build/CMakeFiles/_project_elf_src.dir
+/workspace/project/build/CMakeFiles/hello_world.elf.dir
+/workspace/project/build/CMakeFiles/size.dir
+/workspace/project/build/CMakeFiles/size-files.dir
+/workspace/project/build/CMakeFiles/size-components.dir
+/workspace/project/build/CMakeFiles/uf2.dir
+/workspace/project/build/CMakeFiles/uf2-app.dir
+/workspace/project/build/CMakeFiles/edit_cache.dir
+/workspace/project/build/CMakeFiles/rebuild_cache.dir
+/workspace/project/build/esp-idf/CMakeFiles/edit_cache.dir
+/workspace/project/build/esp-idf/CMakeFiles/rebuild_cache.dir

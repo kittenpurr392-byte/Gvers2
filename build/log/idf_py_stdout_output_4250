@@ -1,0 +1,77 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/gitpod/.espressif/python_env/idf6.0_py3.12_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /workspace/project
+-- IDF_TARGET not set, using default target: esp32
+-- Found Git: /usr/bin/git (found version "2.51.0")
+-- Initialising new submodule components/bootloader/subproject/components/micro-ecc/micro-ecc...
+Submodule path 'components/bootloader/subproject/components/micro-ecc/micro-ecc': checked out '24c60e243580c7868f4334a1ba3123481fe1aa48'
+-- Initialising new submodule components/bt/controller/lib_esp32...
+Submodule path 'components/bt/controller/lib_esp32': checked out '0d1d45e93d45f838df531285799295475de74c1e'
+-- Initialising new submodule components/bt/controller/lib_esp32c2/esp32c2-bt-lib...
+Submodule path 'components/bt/controller/lib_esp32c2/esp32c2-bt-lib': checked out '7778b43e35501ed4bf945dce37b15278a0724b5c'
+-- Initialising new submodule components/bt/controller/lib_esp32c3_family...
+Submodule path 'components/bt/controller/lib_esp32c3_family': checked out '0c68809d62e432427de97b5294f6619307f62f40'
+-- Initialising new submodule components/bt/controller/lib_esp32c5/esp32c5-bt-lib...
+Submodule path 'components/bt/controller/lib_esp32c5/esp32c5-bt-lib': checked out 'afd9ae87541dcea9563408c6de6e4f8950c87d70'
+-- Initialising new submodule components/bt/controller/lib_esp32c6/esp32c6-bt-lib...
+Submodule path 'components/bt/controller/lib_esp32c6/esp32c6-bt-lib': checked out 'bd5914cd7da1b178e60f899d2acc14a9d3df6f2c'
+-- Initialising new submodule components/bt/controller/lib_esp32h2/esp32h2-bt-lib...
+Submodule path 'components/bt/controller/lib_esp32h2/esp32h2-bt-lib': checked out '3874210bfea2a49a8c29d5102a6ae1ecb9fdfbce'
+-- Initialising new submodule components/bt/esp_ble_mesh/lib/lib...
+Submodule path 'components/bt/esp_ble_mesh/lib/lib': checked out 'd9fe7de9a9eb2a4e4c51172b9c303f9d800706fa'
+-- Initialising new submodule components/bt/host/nimble/nimble...
+Submodule path 'components/bt/host/nimble/nimble': checked out '94d14eded823fbc11fcd5cf71178d48f65e20a7c'
+-- Initialising new submodule components/cmock/CMock...
+Submodule path 'components/cmock/CMock': checked out 'eeecc49ce8af123cf8ad40efdb9673e37b56230f'
+Submodule path 'components/cmock/CMock/vendor/c_exception': checked out '71b47be7c950f1bf5f7e5303779fa99a16224bb6'
+Submodule path 'components/cmock/CMock/vendor/unity': checked out 'cf949f45ca6d172a177b00da21310607b97bc7a7'
+-- Initialising new submodule components/esp_coex/lib...
+Submodule path 'components/esp_coex/lib': checked out 'adb3badffe1201033d23c0a3ab596faadd673539'
+-- Initialising new submodule components/esp_phy/lib...
+Submodule path 'components/esp_phy/lib': checked out '45ce2703403784b4c3983a52e453988d61eb0e9d'
+-- Initialising new submodule components/esp_wifi/lib...
+Submodule path 'components/esp_wifi/lib': checked out '700b098c7bccde85aea9e151c37b20fdbff74128'
+-- Initialising new submodule components/heap/tlsf...
+Submodule path 'components/heap/tlsf': checked out '2867f6883a12920b1969ff9624c0ab0e4185c2ce'
+-- Initialising new submodule components/json/cJSON...
+Submodule path 'components/json/cJSON': checked out 'c859b25da02955fef659d658b8f324b5cde87be3'
+-- Initialising new submodule components/lwip/lwip...
+Submodule path 'components/lwip/lwip': checked out 'fd432e4ee2cfb7f7f1c7eb7227e0173412e7b84e'
+-- Initialising new submodule components/mbedtls/mbedtls...
+Submodule path 'components/mbedtls/mbedtls': checked out '05556725a2816aecbf87623c959a4a80ee7eb6de'
+-- Initialising new submodule components/mqtt/esp-mqtt...
+Submodule path 'components/mqtt/esp-mqtt': checked out '6af4446a48ea7fa54948edc4e62277ed70abb6e1'
+-- Initialising new submodule components/openthread/lib...
+Submodule path 'components/openthread/lib': checked out '984efc1578c856af215f33fcfeab645145949b46'
+-- Initialising new submodule components/openthread/openthread...
+Submodule path 'components/openthread/openthread': checked out '3b3dd203be690995d1a89b110322e4eafafc3a3b'
+-- Initialising new submodule components/protobuf-c/protobuf-c...
+Submodule path 'components/protobuf-c/protobuf-c': checked out 'abc67a11c6db271bedbb9f58be85d6f4e2ea8389'
+-- Initialising new submodule components/spiffs/spiffs...
+Submodule path 'components/spiffs/spiffs': checked out '0dbb3f71c5f6fae3747a9d935372773762baf852'
+-- Initialising new submodule components/unity/unity...
+Submodule path 'components/unity/unity': checked out 'bf560290f6020737eafaa8b5cbd2177c3956c03f'
+-- Minimal build - ON
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is GNU 15.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /home/gitpod/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20250920/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/gitpod/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20250920/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/gitpod/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20250920/xtensa-esp-elf/bin/xtensa-esp32-elf-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned 'fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5 SoCs
+-- Project sdkconfig file /workspace/project/sdkconfig
+-- Components: 
+-- Component paths: 
+-- Configuring done (148.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/project/build

@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/workspace/project/build/cmake_install.cmake",
+		"/workspace/project/build/esp-idf/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
