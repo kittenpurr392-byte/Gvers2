@@ -1,0 +1,14 @@
+# ESP-IDF Git Ignore
+build/
+sdkconfig.old
+__pycache__/
+*.pyc
+*.log
+*.elf
+*.bin
+*.map
+*.tmp
+*.DS_Store
+.vscode/
+.idea/
+
